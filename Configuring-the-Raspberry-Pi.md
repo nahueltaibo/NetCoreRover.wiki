@@ -2,4 +2,4 @@
 
 ## Installing dot net core
 
-## Sharing a folder with windows
+## Creating a shared folder
