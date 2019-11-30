@@ -3,4 +3,4 @@
 * [Configuring the Raspberry Pi](Configuring-the-Raspberry-Pi)
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
   * [Installing dot net core](Configuring-the-Raspberry-Pi#installing-dot-net-core)
-  * [Sharing a folder with Windows](Configuring-the-Raspberry-Pi#sharing-a-folder-with-windows)
+  * [Creating a shared folder](Configuring-the-Raspberry-Pi#sharing-a-folder-with-windows)
