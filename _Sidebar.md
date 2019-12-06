@@ -2,4 +2,5 @@
 * [Hardware Needed](Hardware-needed)
 * [Configuring the Raspberry Pi](Configuring-the-Raspberry-Pi)
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
+  * [Enable SSH](Configuring-the-Raspberry-Pi#enabling-ssh)
   * [Creating a shared folder](Configuring-the-Raspberry-Pi#creating-a-shared-folder)
