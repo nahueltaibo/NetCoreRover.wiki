@@ -3,5 +3,5 @@
 * [Configuring the Raspberry Pi](Configuring-the-Raspberry-Pi)
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
   * [Enable SSH](Configuring-the-Raspberry-Pi#enable-ssh)
-  * [Enable VNC Server](Configuring-the-Raspberry-Pi#enable-vnc-server-optional)
+  * [Enable VNC server](Configuring-the-Raspberry-Pi#enable-vnc-server-optional)
   * [Creating a shared folder](Configuring-the-Raspberry-Pi#creating-a-shared-folder)
