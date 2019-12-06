@@ -12,14 +12,7 @@ After making sure that all packages are up to date, we can now install Samba usi
 sudo apt-get install samba samba-common-bin
 ```
 
-### Step 3 (Optional)
-If you don’t want to share all folders and files in the Raspberry Pi, you can create a shared folder using the following command:
-
-```
-mkdir ~/share
-```
-
-### Step 4
+### Step 3
 Now, we need to configure Samba to share the Raspberry Pi directories with another computer within the network. Enter the following command:
 
 ```
@@ -56,7 +49,7 @@ create mask and directory mask: When set to 0777 allows the user to read, write 
 **public**: If set to no, it will only allow valid users to access the shared folder
 After you enter the above information press and hold Ctrl then X and press Y to save the changes.
 
-### Step 5
+### Step 4
 Right now, we only have the user Pi setup in the Raspberry Pi. We now need to add Pi as a Samba user. Enter the following command:
 
 ```
@@ -64,7 +57,7 @@ sudo smbpasswd -a pi
 ```
 Enter a new password when prompted. You can use the same password as your Raspberry Pi user.
 
-### Step 6
+### Step 5
 Last but not least, restart the Samba service using the following command:
 
 ```
