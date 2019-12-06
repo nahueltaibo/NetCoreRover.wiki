@@ -19,8 +19,7 @@ Now, we need to configure Samba to share the Raspberry Pi directories with anoth
 sudo nano /etc/samba/smb.conf
 ```
 
-The Samba configuration file is well documented. You can scroll down the file to see what you would like to enable. You can also remove everything by pressing and holding Ctrl and the Letter K or just copy and paste the following code at the bottom of the file:
-
+The Samba configuration file is well documented. You can scroll down the file to see what you would like to enable. Make sure the following lines are correctly set in that file:
 
 ```
 [global]
