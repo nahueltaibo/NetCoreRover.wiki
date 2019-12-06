@@ -9,7 +9,7 @@ As a note, my development computer is Windows based, so I usually use Etcher to 
 3. Select Enabled next to SSH
 4. Click OK
 
-## Enable VNC Server (optional)
+## Enable VNC server (optional)
 1. Launch Raspberry Pi Configuration from the Preferences menu
 2. Navigate to the Interfaces tab
 3. Select Enabled next to VNC Server
