@@ -1,5 +1,5 @@
 ### Step 1
-First, check and install the latest packages for the Raspberry Pi. Open PuTTY, log into your Pi and then enter the following commands:
+First, update and upgrade your Raspberry Pi packages. Open PuTTY, log into your Pi and then enter the following commands:
 
 ```
 sudo apt-get update && sudo apt-get upgrade
