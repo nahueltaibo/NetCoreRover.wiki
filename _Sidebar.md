@@ -2,5 +2,4 @@
 * [Hardware Needed](Hardware-needed)
 * [Configuring the Raspberry Pi](Configuring-the-Raspberry-Pi)
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
-  * [Installing dot net core](Configuring-the-Raspberry-Pi#installing-dot-net-core)
   * [Creating a shared folder](Configuring-the-Raspberry-Pi#creating-a-shared-folder)
