@@ -24,13 +24,12 @@ The Samba configuration file is well documented. You can scroll down the file to
 
 ```
 [global]
-netbios name = Pi
-server string = The Pi File Center
 workgroup = WORKGROUP
 
-[HOMEPI]
+[pihome]
+comment = Pi Home
 path = /home/pi
-comment = No comment
+browseable=Yes
 writeable=Yes
 create mask=0777
 directory mask=0777
