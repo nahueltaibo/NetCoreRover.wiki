@@ -3,6 +3,4 @@
  
 As a note, my development computer is Windows based, so I usually use Etcher to burn the SD cards, as Raspberry Pi recommends.
 
-## Installing dot net core
-
 ## Creating a shared folder
