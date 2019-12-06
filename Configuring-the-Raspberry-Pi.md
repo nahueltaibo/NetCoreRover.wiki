@@ -3,4 +3,6 @@
  
 As a note, my development computer is Windows based, so I usually use Etcher to burn the SD cards, as Raspberry Pi recommends.
 
+## Enable SSH
+
 ## Creating a shared folder
