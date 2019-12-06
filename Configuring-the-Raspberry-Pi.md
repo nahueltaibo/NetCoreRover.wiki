@@ -19,4 +19,4 @@ For other options to do this, Raspberry Pi foundation has a good article on all 
 
 
 ## Creating a shared folder
-   Creating a shared folder is a little more involved step, because of that, that process has its own page, please follow [these steps]()
+   Creating a shared folder is a little more involved step, because of that, that process has its own page, please follow [these steps](Configuring-a-shared-folder-in-Raspberry-Pi)
