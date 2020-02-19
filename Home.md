@@ -8,6 +8,6 @@ Then we will **Publish the application to the rover's Raspberry Pi using [dotnet
 
 Once the publish is done, we will establish a ssh session to the Raspberry Pi and execute the application.
 
-If we want to **debug** from Visual Studio 2019 preview in the Windows development machine, we will need to attach visual studio debugger to the remote process in the Raspberry Pi. I'll provide detailed instruction on how to do this later.
+If we want to **debug** from Visual Studio 2017 preview in the Windows development machine, we will need to attach visual studio debugger to the remote process in the Raspberry Pi. I'll provide detailed instruction on how to do this later.
 
 Happy making!
