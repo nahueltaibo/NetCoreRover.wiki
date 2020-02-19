@@ -37,4 +37,7 @@ For other options to do this, Raspberry Pi foundation has a good article on all 
     export DOTNET_ROOT=$HOME/dotnet
     export PATH=$PATH:$HOME/dotnet
     ```
-
+1. Test that dotnet was correctly installed
+    ```
+    dotnet --version
+    ```
