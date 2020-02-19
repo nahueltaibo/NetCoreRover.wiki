@@ -4,4 +4,5 @@
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
   * [Enable SSH](Configuring-the-Raspberry-Pi#enable-ssh)
   * [Enable VNC server](Configuring-the-Raspberry-Pi#enable-vnc-server-optional)
+  * [Install Net Core 2.2](https://github.com/nahueltaibo/netcorerover/wiki/Configuring-the-Raspberry-Pi#install-net-core-22)
 * [Configuring the development environment](Configuring-the-Development-Environment)
