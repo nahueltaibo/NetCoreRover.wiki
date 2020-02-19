@@ -19,25 +19,25 @@ As a note, my development computer is Windows based, so I usually use Etcher to 
 
 For other options to do this, Raspberry Pi foundation has a good article on all the ways you can enable SSH. [Please follow those steps](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
-## Install net core 3.1
-1. Create the directory where netcore will be installed
+## Install net core 2.2
+
+1. Install required dependencies
     ```
-    mkdir $HOME/dotnet
+    sudo apt-get install curl libunwind8 gettext
+1. Download netcore 
     ```
-1. Download the compressed file from visual studio (use the link bellow or get the latest **Linux ARM64** version from [here](https://dotnet.microsoft.com/download/dotnet-core/3.1))
+    wget https://download.visualstudio.microsoft.com/download/pr/18738093-b024-4353-96c2-4e1d2285a5e4/5e86ebbca79e71486aa2b18af0214ae9/dotnet-sdk-2.2.207-linux-arm64.tar.gz
     ```
-    sudo wget https://download.visualstudio.microsoft.com/download/pr/2ea7ea69-6110-4c39-a07c-bd4df663e49b/5d60f17a167a5696e63904f7a586d072/dotnet-sdk-3.1.102-linux-arm64.tar.gz
+1. Create the directory for netcore
     ```
-1. Uncompress the downloaded file
+    mkdir -p $HOME/dotnet
     ```
-    sudo tar zxf dotnet-sdk-3.1.102-linux-arm64.tar.gz -C $HOME/dotnet
+1. Uncompress netcore download to the created directory
     ```
-1. Add dotnet to the PATH
+    tar zxf dotnet-sdk-2.2.207-linux-arm64.tar.gz -C $HOME/dotnet
     ```
-    export DOTNET_ROOT=$HOME/dotnet
+1. Add required netcore environment variables
+    ```
+    export DOTNET_ROOT=$HOME/dotnet 
     export PATH=$PATH:$HOME/dotnet
-    ```
-1. Test that dotnet was correctly installed
-    ```
-    dotnet --version
     ```
