@@ -4,7 +4,7 @@ In this page we'll describe:
 * How to run it on the Raspberry pi
 
 ## Create your first application
-1. Open Visual Studio 2019 Community Preview
+1. Open Visual Studio
 1. Create a new Net Core Console Application
 1. Run it as is, to see the console output and check it works on the Windows box
 1. Edit the *.csproj file and add the following content (We will [dotnet-publish-ssh](https://github.com/albekov/dotnet-publish-ssh) to publish to the raspberry pi)
