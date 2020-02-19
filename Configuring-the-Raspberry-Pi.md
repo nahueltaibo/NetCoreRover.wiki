@@ -19,7 +19,3 @@ As a note, my development computer is Windows based, so I usually use Etcher to 
 
 For other options to do this, Raspberry Pi foundation has a good article on all the ways you can enable SSH. [Please follow those steps](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
-
-
-## Creating a shared folder
-   Creating a shared folder is a little more involved step, because of that, the process has its own wiki page, please follow [these steps](Configuring-a-shared-folder-in-Raspberry-Pi)
