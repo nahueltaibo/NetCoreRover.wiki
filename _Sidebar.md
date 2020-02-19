@@ -4,3 +4,4 @@
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
   * [Enable SSH](Configuring-the-Raspberry-Pi#enable-ssh)
   * [Enable VNC server](Configuring-the-Raspberry-Pi#enable-vnc-server-optional)
+* [Configuring the development environment](Configuring-the-Development-Environment)
