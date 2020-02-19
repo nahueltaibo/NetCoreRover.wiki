@@ -41,3 +41,5 @@ For other options to do this, Raspberry Pi foundation has a good article on all 
     export DOTNET_ROOT=$HOME/dotnet 
     export PATH=$PATH:$HOME/dotnet
     ```
+
+1. Edit the ~/.bashrc file and add `:$HOME/dotnet` to the end of the existing PATH statement. If no PATH statement is included, add a new line with export `PATH=$PATH:$HOME/dotnet`.
