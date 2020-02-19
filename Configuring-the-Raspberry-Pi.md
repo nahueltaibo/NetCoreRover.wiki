@@ -19,3 +19,22 @@ As a note, my development computer is Windows based, so I usually use Etcher to 
 
 For other options to do this, Raspberry Pi foundation has a good article on all the ways you can enable SSH. [Please follow those steps](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
+## Install net core 3.1
+1. Create the directory where netcore will be installed
+    ```
+    mkdir $HOME/dotnet
+    ```
+1. Download the compressed file from visual studio
+    ```
+    sudo wget https://download.visualstudio.microsoft.com/download/pr/2ea7ea69-6110-4c39-a07c-bd4df663e49b/5d60f17a167a5696e63904f7a586d072/dotnet-sdk-3.1.102-linux-arm64.tar.gz
+    ```
+1. Uncompress the downloaded file
+    ```
+    sudo tar zxf dotnet-sdk-3.1.102-linux-arm64.tar.gz -C $HOME/dotnet
+    ```
+1. Add dotnet to the PATH
+    ```
+    export DOTNET_ROOT=$HOME/dotnet
+    export PATH=$PATH:$HOME/dotnet
+    ```
+
