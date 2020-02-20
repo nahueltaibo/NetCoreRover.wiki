@@ -26,7 +26,7 @@ For other options to do this, Raspberry Pi foundation has a good article on all 
     ```
 1. Download netcore 
     ```
-    wget https://download.visualstudio.microsoft.com/download/pr/18738093-b024-4353-96c2-4e1d2285a5e4/5e86ebbca79e71486aa2b18af0214ae9/dotnet-sdk-2.2.207-linux-arm64.tar.gz
+    wget https://download.visualstudio.microsoft.com/download/pr/fca1c415-b70c-4134-8844-ea947f410aad/901a86c12be90a67ec37cd0cc59d5070/dotnet-sdk-2.2.207-linux-arm.tar.gz
     ```
 1. Create the directory for netcore
     ```
@@ -34,7 +34,7 @@ For other options to do this, Raspberry Pi foundation has a good article on all 
     ```
 1. Uncompress netcore download to the created directory
     ```
-    tar zxf dotnet-sdk-2.2.207-linux-arm64.tar.gz -C $HOME/dotnet
+    tar zxf dotnet-sdk-2.2.207-linux-arm.tar.gz -C $HOME/dotnet
     ```
 1. Add required netcore environment variables
     ```
