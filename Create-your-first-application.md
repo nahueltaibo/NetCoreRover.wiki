@@ -13,6 +13,23 @@ In this page we'll describe:
         <DotNetCliToolReference Include="DotnetPublishSsh" Version="0.1.0" />
     </ItemGroup>
     ```
+## Create a publish profile
+  You will need to create a publish profile, that is what we will be using to publish to the raspberry pi
+1. Right click your project in the Solution Explorer
+1. Select Publish
+1. In the publish target select *Folder* and press publish
+1. In the Publish screen press the *Configure...* link
+1. In the Profile settings popup select:
+   1. **Configuration:** Debug|Any CPU
+   1. **Target Framework:** netcoreapp2.2
+   1. **Deployment Mode:** Framework Dependent
+   1. **Target Runtime:** linux-x64 (We will change this later to linux-arm)
+   1. **Target Location:** leave it as is, we wont use that anyway
+1. Open your project folder\Properties\PublishProfiles\*<your publish profile>*.pubxml
+1. Manually change the RuntimeIdentifier from **linux-x64** to **linux-arm** (We need to do this manually as Visual Studio 2017 doesn't support it out of the box)
+
+
+
 ## Publish to your Raspberry Pi
 
 1. On the Package Management Console run the following commands
