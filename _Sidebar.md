@@ -6,4 +6,4 @@
   * [Enable VNC server](Configuring-the-Raspberry-Pi#enable-vnc-server-optional)
   * [Install Net Core 2.2](https://github.com/nahueltaibo/netcorerover/wiki/Configuring-the-Raspberry-Pi#install-net-core-22)
 * [Configuring the development environment](Configuring-the-Development-Environment)
-* [Create a netcore test application](Create-your-first-application)
+* [Create a netcore test application](Create-a-netcore-test-application)
