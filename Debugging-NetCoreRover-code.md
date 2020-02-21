@@ -1,12 +1,12 @@
 As a developers, we all know that without being able to debug the application, we wont get really far...
 So this is probably the most important page in this wiki.
 
-To follow this article you should alread have:
+### To follow this article you should already have:
 * downloaded NetCoreRover source code
 * Build the solution without errors
 * Published the application to your raspberry pi (using publish-ssh)
 
-Ok, so to debug your application you should:
+### Ok, so to debug your application you should:
 1. Open an ssh connection with your raspberry pi (ie: using putty)
 1. Go to the folder where NetCoreRover is
 1. Run the following command, so the rover starts waiting for a debugger to attach
