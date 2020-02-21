@@ -7,4 +7,4 @@
   * [Install Net Core 2.2](https://github.com/nahueltaibo/netcorerover/wiki/Configuring-the-Raspberry-Pi#install-net-core-22)
 * [Configuring the development environment](Configuring-the-Development-Environment)
 * [Create a netcore test application](Create-a-netcore-test-application)
-* [Run the NetCoreRover source code](Run-the-NetCoreRover-code)
+* [Debugging the NetCoreRover code](Debugging-NetCoreRover-code)
