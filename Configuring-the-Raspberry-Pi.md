@@ -18,28 +18,16 @@ As a note, my development computer is Windows based, so I use Etcher to burn the
 
 For other options to do this, Raspberry Pi foundation has a good article on all the ways you can enable SSH. [Please follow those steps](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
-## Install net core 2.2
-
-1. Install required dependencies
-    ```
-    sudo apt-get install curl libunwind8 gettext
-    ```
-1. Download netcore 
-    ```
-    wget https://download.visualstudio.microsoft.com/download/pr/fca1c415-b70c-4134-8844-ea947f410aad/901a86c12be90a67ec37cd0cc59d5070/dotnet-sdk-2.2.207-linux-arm.tar.gz
-    ```
-1. Create the directory for netcore
-    ```
-    mkdir -p $HOME/dotnet
-    ```
-1. Uncompress netcore download to the created directory
-    ```
-    tar zxf dotnet-sdk-2.2.207-linux-arm.tar.gz -C $HOME/dotnet
-    ```
-1. Add required netcore environment variables
-    ```
-    export DOTNET_ROOT=$HOME/dotnet 
-    export PATH=$PATH:$HOME/dotnet
-    ```
-
-1. Edit the ~/.bashrc file and add `:$HOME/dotnet` to the end of the existing PATH statement. If no PATH statement is included, add a new line with export `PATH=$PATH:$HOME/dotnet`.
+## Configure the Environment to run the NetCoreRover
+1. Run the following command to download the setup script
+```
+    wget https://github.com/nahueltaibo/netcorerover/blob/master/scripts/setup.sh
+```
+1. Make the script executable
+```
+    chmod +x setup.sh
+```
+1. Cross your fingers while waiting for the script to run successfully..
+```
+    ./setup.sh
+```
