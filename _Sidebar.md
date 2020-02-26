@@ -4,7 +4,7 @@
   * [Installing Raspbian](Configuring-the-Raspberry-Pi#installing-raspbian)
   * [Enable SSH](Configuring-the-Raspberry-Pi#enable-ssh)
   * [Enable VNC server](Configuring-the-Raspberry-Pi#enable-vnc-server-optional)
-  * [Install Net Core 2.2](https://github.com/nahueltaibo/netcorerover/wiki/Configuring-the-Raspberry-Pi#install-net-core-22)
+  * [Environment Setup script](Configuring-the-Raspberry-Pi#configure-the-environment-to-run-the-netcorerover2)
 * [Configuring the development environment](Configuring-the-Development-Environment)
 * [Create a netcore test application](Create-a-netcore-test-application)
 * [Debugging the NetCoreRover code](Debugging-NetCoreRover-code)
