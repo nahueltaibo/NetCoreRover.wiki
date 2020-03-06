@@ -10,7 +10,8 @@
     - [from Amazon](https://www.amazon.ca/perseids-Chassis-Encoder-Battery-Arduino/dp/B07DNXBFQN/ref=sr_1_5?keywords=arduino+smart+car+chassis&qid=1582831973&sr=8-5)
 3. **A Motor Hat**
     - [from Aliexpress](https://s.click.aliexpress.com/e/mF4CLaay) OR
-    - [from Adafruit's](https://www.adafruit.com/product/2348)
+    - [from Adafruit's](https://www.adafruit.com/product/2348) OR
+    - [from Amazon](https://www.amazon.ca/Adafruit-Stepper-Motor-HAT-Raspberry/dp/B00TIY5JM8)
 4. **A generic bluetooth gamepad**
     - [from Aliexpress](https://s.click.aliexpress.com/e/szGr8vbw) OR
     - [from Amazon](https://www.amazon.ca/Wireless-Bluetooth-Controller-Gamepad-function/dp/B07C4Q1NMW/ref=sr_1_6?keywords=bluetooth+gamepad&qid=1575143935&refinements=p_85%3A5690392011&rnid=5690384011&rps=1&sr=8-6)
