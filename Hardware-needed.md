@@ -1,5 +1,5 @@
 ### At a minimum you'll need:
-1. [Raspberry Pi 3B+](https://www.canakit.com/raspberry-pi-3-model-b-plus-starter-kit.html) (or [a Raspberry pi 4B+](https://www.canakit.com/raspberry-pi-4-complete-starter-kit.html) if you prefer so)
+1. [Raspberry Pi 3B+](https://www.canakit.com/raspberry-pi-3-model-b-plus-starter-kit.html) (or [a Raspberry pi 4B+](https://www.amazon.ca/LABISTS-Raspberry-Heatsinks-Necessary-Accessories/dp/B07XLMVYJJ/ref=sr_1_1_sspa?crid=2SUQ11WYORIGI&keywords=raspberry+pi&qid=1583506432) if you prefer so)
 2. A basic rover chassis kit ([like this one](https://www.amazon.ca/perseids-Chassis-Encoder-Battery-Arduino/dp/B07DNXBFQN/ref=sr_1_5?keywords=arduino+smart+car+chassis&qid=1582831973&sr=8-5))
 3. A Motor Hat ([Adafruit's version](https://www.adafruit.com/product/2348) or [a generic one](https://s.click.aliexpress.com/e/mF4CLaay))
 4. A generic bluetooth gamepad (you can get it at [Amazon](https://www.amazon.ca/Wireless-Bluetooth-Controller-Gamepad-function/dp/B07C4Q1NMW/ref=sr_1_6?keywords=bluetooth+gamepad&qid=1575143935&refinements=p_85%3A5690392011&rnid=5690384011&rps=1&sr=8-6) or [Aliexpress](https://s.click.aliexpress.com/e/szGr8vbw))
