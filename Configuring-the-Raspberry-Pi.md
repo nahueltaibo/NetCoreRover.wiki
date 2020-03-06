@@ -21,7 +21,7 @@ For other options to do this, Raspberry Pi foundation has a good article on all 
 ## Configure the Environment to run the NetCoreRover
 1. Run the following command to download the setup script
 ```
-    wget https://github.com/nahueltaibo/netcorerover/blob/master/scripts/setup.sh
+    wget https://raw.githubusercontent.com/nahueltaibo/NetCoreRover/master/scripts/setup.sh
 ```
 1. Make the script executable
 ```
