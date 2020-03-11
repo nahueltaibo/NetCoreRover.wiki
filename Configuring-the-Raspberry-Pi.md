@@ -10,6 +10,13 @@ As a note, my development computer is Windows based, so I use Etcher to burn the
 3. Select Enabled next to SSH
 4. Click OK
 
+## Set the host name of your Pi
+1. Launch Raspberry Pi Configuration from the Preferences menu
+2. Navigate to the System tab
+3. Set the **Hostname** field to whatever you like
+4. Click OK
+
+
 ## Enable VNC server (optional)
 1. Launch Raspberry Pi Configuration from the Preferences menu
 2. Navigate to the Interfaces tab
