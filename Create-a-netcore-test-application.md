@@ -34,12 +34,16 @@ In this page we'll describe:
 ## Publish to your Raspberry Pi
 
 1. On the Package Management Console run the following commands
-  - `dotnet restore` To restore the nuget packages and tools
-  - `cd MyConsoleApp` To get to the folder were the MyConsoleApp.csproj file is
-  - `dotnet publish-ssh` To check that the ssh-publish tool is was correctly installed. This should show in console the output of the publish-ssh tool
+   - `dotnet restore` To restore the nuget packages and tools
+   - `cd MyConsoleApp` To get to the folder were the MyConsoleApp.csproj file is
+   - `dotnet publish-ssh` To check that the ssh-publish tool is was correctly installed. This should show in console the output of the publish-ssh tool
 
 1. Run the publish command
     ```
-    dotnet publish-ssh --ssh-host raspberry --ssh-user pi --ssh-password secretPassword --ssh-path /home/pi/dev/projectName
+    dotnet publish-ssh --ssh-host raspberrypi --ssh-user pi --ssh-password raspberry --ssh-path /home/pi/dev/MyConsoleApp
      ```
-  where **raspberry** is the host name you configured [here](https://github.com/nahueltaibo/NetCoreRover/wiki/Configuring-the-Raspberry-Pi#set-the-host-name-of-your-pi)
+   Command parameter explanation:
+   - **raspberry** is the host name you configured [here](https://github.com/nahueltaibo/NetCoreRover/wiki/Configuring-the-Raspberry-Pi#set-the-host-name-of-your-pi) (raspberrypi is the default)
+   - **pi** is Raspberry Pi's username you are using (pi is the default)
+   - **raspberry** is the Raspberry Pi user's password
+   - **/home/pi/dev/MyConsoleApp** is the path in the Raspberry Pi were you want your application to be publish
