@@ -25,6 +25,7 @@ In this page we'll describe:
    1. **Deployment Mode:** Framework Dependent
    1. **Target Runtime:** linux-x64 (We will change this later to linux-arm)
    1. **Target Location:** leave it as is, we wont use that anyway
+1. Press **Save** to create the profile
 1. Open your project folder\Properties\PublishProfiles\*<your publish profile>*.pubxml
 1. Manually change the RuntimeIdentifier from **linux-x64** to **linux-arm** (We need to do this manually as Visual Studio 2017 doesn't support it out of the box)
 
