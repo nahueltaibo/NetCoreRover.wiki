@@ -5,7 +5,7 @@ In this page we'll describe:
 
 ## Create your first application
 1. Open Visual Studio
-1. Create a new Net Core Console Application
+1. Create a new Net Core Console Application (ie: MyConsoleApp)
 1. Run it as is, to see the console output and check it works on the Windows box
 1. Edit the *.csproj file and add the following content (We will [dotnet-publish-ssh](https://github.com/albekov/dotnet-publish-ssh) to publish to the raspberry pi)
     ```
@@ -34,15 +34,12 @@ In this page we'll describe:
 ## Publish to your Raspberry Pi
 
 1. On the Package Management Console run the following commands
-    ```
-    dotnet restore
-    cd <your project folder>
-    dotnet publish-ssh
-    ```
-    You should see the output of the publish-ssh tool
+  - `dotnet restore` To restore the nuget packages and tools
+  - `cd MyConsoleApp` To get to the folder were the MyConsoleApp.csproj file is
+  - `dotnet publish-ssh` To check that the ssh-publish tool is was correctly installed. This should show in console the output of the publish-ssh tool
 
 1. Run the publish command
     ```
-    dotnet publish-ssh --ssh-host raspberryPiHostName --ssh-user pi --ssh-password secretPassword --ssh-path /home/pi/dev/projectName
-    ```
-  
+    dotnet publish-ssh --ssh-host raspberry --ssh-user pi --ssh-password secretPassword --ssh-path /home/pi/dev/projectName
+     ```
+  where **raspberry** is the host name you configured [here](https://github.com/nahueltaibo/NetCoreRover/wiki/Configuring-the-Raspberry-Pi#set-the-host-name-of-your-pi)
