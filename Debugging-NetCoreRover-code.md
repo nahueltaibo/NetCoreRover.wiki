@@ -22,6 +22,7 @@ So this is probably the most important page in this wiki.
    1. Select connection type: SSH
    1. Select Connection target: <Your raspberry pi connection>
    1. On the Available Processes, double click the dotnet process with name **dotnet Rover.Host.dll** (or similar)
+   1. Tick the “Managed (.NET Core for Unix)” box and hit OK.
    1. Visual studio should break at your added breakpoint..
 
 If this doesn't work as straight forward as explained here, please let me know so I update the steps. I think its really important this is easy to follow as without debugging we cant get too far.
